@@ -30,7 +30,7 @@
   if (bottom) {
     bottom.outerHTML =
       '<footer class="footer"><div class="wrap">' +
-      '<span>© 2026 Gwenaëlle Besson · Montpellier</span>' +
+      '<span>© 2026 Gwenaëlle Besson · Hérault</span>' +
       '<nav aria-label="Réseaux">' +
       '<a href="' + S.linkedin + '">LinkedIn</a><a href="' + S.instagram + '">Instagram</a><a href="mentions-legales.html"' + cur('mentions') + '>Mentions légales</a><a href="#top">Haut de page ↑</a>' +
       '</nav></div></footer>';
